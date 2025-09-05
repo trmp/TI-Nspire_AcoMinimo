@@ -1,0 +1,51 @@
+﻿Variável,Descrição,Valor (ex.),Notas
+VIGA (beam_),,,
+beam_b,largura b (mm),200,Viga 20 cm
+beam_h,altura h (mm),500,Altura total 50 cm
+beam_d,altura útil d (mm),450,Estimando cobrimento/estribo
+beam_fck,fck (MPa),30,
+beam_fyk,fyk (MPa),500,CA-50
+beam_gamma,γs,1.15,
+beam_zf,z/d,0.9,"Alavanca ~0,9d"
+beam_kc,kc,0.4,Flexão simples
+beam_km,modo k,0,0=intrínseca retang.
+beam_ss,σs (MPa),200,Tensão pós-fissuração
+beam_fcte,fctef (MPa),3.0,Se idade não conhecida
+beam_Act,Act (mm²),0,0 = usa b*ht_trac
+beam_htt,h_t tração (mm),250,Zona tracionada
+beam_phi_long,φ long (mm),12.5,
+beam_cob,cobrimento (mm),30,
+beam_phi_st,φ estribo (mm),6.3,
+beam_sest,s estribo informado (cm),20,Opcional p/ checar
+beam_deflim,usar limites padrão (0/1),1,1 = usa fórmulas
+beam_smax,s_long_max fixo (mm),200,Se deflim=0
+beam_semax,s_estr_max fixo (mm),300,Se deflim=0
+LAJE (slab_),,,
+slab_h,espessura h (mm),120,Laje 12 cm
+slab_d,altura útil d (mm),100,
+slab_fck,fck (MPa),25,
+slab_fyk,fyk (MPa),500,CA-50
+slab_gamma,γs,1.15,
+slab_zf,z/d,0.9,
+slab_kc,kc,0.4,
+slab_km,modo k,0,
+slab_ss,σs (MPa),200,
+slab_fcte,fctef (MPa),3.0,
+slab_Act,Act (mm²),0,
+slab_htt,h_t tração (mm),60,
+slab_phi,φ (mm),8.0,
+slab_s,s informado (cm),15,Opcional
+PILAR (col_),,,
+col_b,largura b (mm),250,
+col_h,altura h (mm),400,
+col_fck,fck (MPa),30,
+col_fyk,fyk (MPa),500,
+col_rmin,ρ min,0.008,"0,8%"
+col_rmax,ρ max,0.06,6%
+col_phi,φ longitudinal (mm),12.5,
+col_phi_st,φ estribo (mm),6.3,
+col_cob,cobrimento (mm),30,
+col_sfmax,s face máx (mm),200,
+col_sclmin,s claro mín (mm),20,
+col_stmax,s tie máx (mm),200,
+col_sest,s estribo informado (cm),15,Opcional

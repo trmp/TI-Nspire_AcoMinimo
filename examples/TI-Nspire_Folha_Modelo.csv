@@ -1,0 +1,51 @@
+﻿Variável,Descrição
+VIGA (beam_),
+beam_b,largura b (mm)
+beam_h,altura h (mm)
+beam_d,altura útil d (mm)
+beam_fck,fck (MPa)
+beam_fyk,fyk (MPa)
+beam_gamma,γs
+beam_zf,z/d
+beam_kc,kc
+beam_km,modo k
+beam_ss,σs (MPa)
+beam_fcte,fctef (MPa)
+beam_Act,Act (mm²)
+beam_htt,h_t tração (mm)
+beam_phi_long,φ longitudinal (mm)
+beam_cob,cobrimento (mm)
+beam_phi_st,φ estribo (mm)
+beam_sest,s estribo informado (cm)
+beam_deflim,usar limites padrão (0/1)
+beam_smax,s_long_max fixo (mm)
+beam_semax,s_estr_max fixo (mm)
+LAJE (slab_),
+slab_h,espessura h (mm)
+slab_d,altura útil d (mm)
+slab_fck,fck (MPa)
+slab_fyk,fyk (MPa)
+slab_gamma,γs
+slab_zf,z/d
+slab_kc,kc
+slab_km,modo k
+slab_ss,σs (MPa)
+slab_fcte,fctef (MPa)
+slab_Act,Act (mm²)
+slab_htt,h_t tração (mm)
+slab_phi,φ (mm)
+slab_s,s informado (cm)
+PILAR (col_),
+col_b,largura b (mm)
+col_h,altura h (mm)
+col_fck,fck (MPa)
+col_fyk,fyk (MPa)
+col_rmin,ρ min
+col_rmax,ρ max
+col_phi,φ longitudinal (mm)
+col_phi_st,φ estribo (mm)
+col_cob,cobrimento (mm)
+col_sfmax,s face máx (mm)
+col_sclmin,s claro mín (mm)
+col_stmax,s tie máx (mm)
+col_sest,s estribo informado (cm)

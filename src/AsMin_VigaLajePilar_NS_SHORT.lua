@@ -1,0 +1,3 @@
+-- AsMin_VigaLajePilar_NS_SHORT.lua
+-- (conteúdo completo do script já fornecido anteriormente)
+-- Cole este código no Editor de Script do TI-Nspire e use Set Script.
